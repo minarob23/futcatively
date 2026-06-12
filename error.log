@@ -1,0 +1,28 @@
+﻿node : file:///D:/%D9%85%D9%88%D9%82%D8%B9%20%D9%81%D8%B1%D9%8A%D9%84%D8%A7%D9%86%D8%B3%D8%B1%20
+%D9%84%D9%84%D9%85%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D9%86/next.config.mjs:1
+At line:1 char:1
++ node node_modules/next/dist/bin/next dev -p 4028 2>&1 | Out-File -Fil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///D:/%D9%...xt.config.mjs:1:String) [], Remo 
+   teException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+import { imageHosts } from './image-hosts.config.js';
+         ^^^^^^^^^^
+SyntaxError: Named export 'imageHosts' not found. The requested module 
+'./image-hosts.config.js' is a CommonJS module, which may not support all module.exports as 
+named exports.
+CommonJS modules can always be imported via the default export, for example using:
+
+import pkg from './image-hosts.config.js';
+const { imageHosts } = pkg;
+
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:171:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:254:5)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:485:26)
+    at async loadConfig (D:\┘à┘ê┘é╪╣ ┘╪▒┘è┘╪د┘╪│╪▒ 
+┘┘┘à╪ذ╪▒┘à╪ش┘è┘\node_modules\next\dist\server\config.js:776:36)
+    at async Module.nextDev (D:\┘à┘ê┘é╪╣ ┘╪▒┘è┘╪د┘╪│╪▒ 
+┘┘┘à╪ذ╪▒┘à╪ش┘è┘\node_modules\next\dist\cli\next-dev.js:190:14)
+
+Node.js v22.5.1

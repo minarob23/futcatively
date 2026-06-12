@@ -1,0 +1,252 @@
+[
+  {
+    "id": "c1",
+    "title": "Implement LRU Cache",
+    "difficulty": "Medium",
+    "category": "Data Structures",
+    "points": 150,
+    "completions": 2847,
+    "timeLimit": 30,
+    "description": "Design a data structure that follows the constraints of a Least Recently Used (LRU) cache.\n\nImplement the `LRUCache` class:\n- `LRUCache(int capacity)` — Initialize the LRU cache with positive size capacity.\n- `int get(int key)` — Return the value of the key if the key exists, otherwise return -1.\n- `void put(int key, int value)` — Update the value of the key if it exists. Otherwise, add the key-value pair. If the cache is at maximum capacity, evict the least recently used key first.",
+    "examples": [
+      {
+        "input": "LRUCache(2)\nput(1,1)\nput(2,2)\nget(1)\nput(3,3)\nget(2)\nput(4,4)\nget(1)\nget(3)\nget(4)",
+        "output": "[null,null,null,1,null,-1,null,4,3,4]",
+        "explanation": "After put(3,3), key 2 is evicted. get(2) returns -1. After put(4,4), key 1 is evicted."
+      }
+    ],
+    "starterCode": {
+      "javascript": "class LRUCache {\n  constructor(capacity) {\n    // Your code here\n  }\n\n  get(key) {\n    // Your code here\n  }\n\n  put(key, value) {\n    // Your code here\n  }\n}\n",
+      "python": "class LRUCache:\n    def __init__(self, capacity: int):\n        # Your code here\n        pass\n\n    def get(self, key: int) -> int:\n        # Your code here\n        pass\n\n    def put(self, key: int, value: int) -> None:\n        # Your code here\n        pass\n"
+    },
+    "testCases": [
+      { "input": "LRUCache(2);put(1,1);put(2,2);get(1);put(3,3);get(2)", "expected": "1,-1" },
+      { "input": "LRUCache(1);put(2,1);get(2);put(3,2);get(2);get(3)", "expected": "1,-1,2" }
+    ],
+    "tags": ["Hash Map", "Doubly Linked List", "Design"]
+  },
+  {
+    "id": "c2",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "category": "Arrays",
+    "points": 100,
+    "completions": 8921,
+    "timeLimit": 20,
+    "description": "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`.\n\nYou may assume that each input would have exactly one solution, and you may not use the same element twice.\n\nYou can return the answer in any order.",
+    "examples": [
+      { "input": "nums = [2,7,11,15], target = 9", "output": "[0,1]", "explanation": "nums[0] + nums[1] = 2 + 7 = 9" },
+      { "input": "nums = [3,2,4], target = 6", "output": "[1,2]", "explanation": "nums[1] + nums[2] = 2 + 4 = 6" }
+    ],
+    "starterCode": {
+      "javascript": "function twoSum(nums, target) {\n  // Your code here\n};\n",
+      "python": "def twoSum(nums, target):\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "[2,7,11,15],9", "expected": "[0,1]" },
+      { "input": "[3,2,4],6", "expected": "[1,2]" },
+      { "input": "[3,3],6", "expected": "[0,1]" }
+    ],
+    "tags": ["Hash Map", "Array"]
+  },
+  {
+    "id": "c3",
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "category": "Stack",
+    "points": 100,
+    "completions": 6543,
+    "timeLimit": 20,
+    "description": "Given a string `s` containing just the characters `(`, `)`, `{`, `}`, `[` and `]`, determine if the input string is valid.\n\nAn input string is valid if:\n1. Open brackets must be closed by the same type of brackets.\n2. Open brackets must be closed in the correct order.\n3. Every close bracket has a corresponding open bracket of the same type.",
+    "examples": [
+      { "input": "s = \"()\"", "output": "true" },
+      { "input": "s = \"()[]{}\"", "output": "true" },
+      { "input": "s = \"(]\"", "output": "false" }
+    ],
+    "starterCode": {
+      "javascript": "function isValid(s) {\n  // Your code here\n};\n",
+      "python": "def isValid(s: str) -> bool:\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "()", "expected": "true" },
+      { "input": "()[]{}", "expected": "true" },
+      { "input": "(]", "expected": "false" },
+      { "input": "([)]", "expected": "false" }
+    ],
+    "tags": ["Stack", "String"]
+  },
+  {
+    "id": "c4",
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "points": 200,
+    "completions": 3421,
+    "timeLimit": 30,
+    "description": "Given the `root` of a binary tree, return the level order traversal of its nodes' values (i.e., from left to right, level by level).",
+    "examples": [
+      { "input": "root = [3,9,20,null,null,15,7]", "output": "[[3],[9,20],[15,7]]" },
+      { "input": "root = [1]", "output": "[[1]]" },
+      { "input": "root = []", "output": "[]" }
+    ],
+    "starterCode": {
+      "javascript": "function levelOrder(root) {\n  // Your code here\n};\n",
+      "python": "def levelOrder(root):\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "[3,9,20,null,null,15,7]", "expected": "[[3],[9,20],[15,7]]" },
+      { "input": "[1]", "expected": "[[1]]" }
+    ],
+    "tags": ["BFS", "Tree", "Queue"]
+  },
+  {
+    "id": "c5",
+    "title": "Merge K Sorted Lists",
+    "difficulty": "Hard",
+    "category": "Linked Lists",
+    "points": 300,
+    "completions": 1203,
+    "timeLimit": 45,
+    "description": "You are given an array of `k` linked-lists `lists`, each linked-list is sorted in ascending order.\n\nMerge all the linked-lists into one sorted linked-list and return it.",
+    "examples": [
+      { "input": "lists = [[1,4,5],[1,3,4],[2,6]]", "output": "[1,1,2,3,4,4,5,6]" },
+      { "input": "lists = []", "output": "[]" }
+    ],
+    "starterCode": {
+      "javascript": "function mergeKLists(lists) {\n  // Your code here\n};\n",
+      "python": "def mergeKLists(lists):\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "[[1,4,5],[1,3,4],[2,6]]", "expected": "[1,1,2,3,4,4,5,6]" },
+      { "input": "[]", "expected": "[]" }
+    ],
+    "tags": ["Heap", "Divide & Conquer", "Linked List"]
+  },
+  {
+    "id": "c6",
+    "title": "Rate Limiter Implementation",
+    "difficulty": "Hard",
+    "category": "System Design",
+    "points": 350,
+    "completions": 743,
+    "timeLimit": 60,
+    "description": "Implement a rate limiter using the Token Bucket algorithm.\n\nThe rate limiter should:\n- Allow `maxTokens` requests per `windowInSeconds` seconds\n- Return true if the request is allowed, false if rate limited\n- Be thread-safe (assume single-threaded for this exercise)\n- Support multiple users/keys independently",
+    "examples": [
+      {
+        "input": "RateLimiter(5, 1) // 5 req/second\nallowRequest('user1') x6 within 1 second",
+        "output": "true,true,true,true,true,false",
+        "explanation": "First 5 requests allowed, 6th is rate limited"
+      }
+    ],
+    "starterCode": {
+      "javascript": "class RateLimiter {\n  constructor(maxTokens, windowInSeconds) {\n    // Your code here\n  }\n\n  allowRequest(userId) {\n    // Return boolean\n  }\n}\n",
+      "python": "import time\n\nclass RateLimiter:\n    def __init__(self, max_tokens: int, window_seconds: int):\n        # Your code here\n        pass\n\n    def allow_request(self, user_id: str) -> bool:\n        # Return boolean\n        pass\n"
+    },
+    "testCases": [
+      { "input": "maxTokens=3,window=1;allowRequest(u1)x4", "expected": "true,true,true,false" }
+    ],
+    "tags": ["Algorithms", "Design", "System Design"]
+  },
+  {
+    "id": "c7",
+    "title": "Maximum Subarray (Kadane's Algorithm)",
+    "difficulty": "Medium",
+    "category": "Dynamic Programming",
+    "points": 150,
+    "completions": 5632,
+    "timeLimit": 25,
+    "description": "Given an integer array `nums`, find the subarray with the largest sum, and return its sum.",
+    "examples": [
+      { "input": "nums = [-2,1,-3,4,-1,2,1,-5,4]", "output": "6", "explanation": "The subarray [4,-1,2,1] has the largest sum 6" },
+      { "input": "nums = [1]", "output": "1" },
+      { "input": "nums = [5,4,-1,7,8]", "output": "23" }
+    ],
+    "starterCode": {
+      "javascript": "function maxSubArray(nums) {\n  // Your code here\n};\n",
+      "python": "def maxSubArray(nums):\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "[-2,1,-3,4,-1,2,1,-5,4]", "expected": "6" },
+      { "input": "[1]", "expected": "1" },
+      { "input": "[5,4,-1,7,8]", "expected": "23" }
+    ],
+    "tags": ["DP", "Array", "Divide & Conquer"]
+  },
+  {
+    "id": "c8",
+    "title": "Reverse a Linked List",
+    "difficulty": "Easy",
+    "category": "Linked Lists",
+    "points": 100,
+    "completions": 7894,
+    "timeLimit": 20,
+    "description": "Given the `head` of a singly linked list, reverse the list, and return the reversed list.",
+    "examples": [
+      { "input": "head = [1,2,3,4,5]", "output": "[5,4,3,2,1]" },
+      { "input": "head = [1,2]", "output": "[2,1]" },
+      { "input": "head = []", "output": "[]" }
+    ],
+    "starterCode": {
+      "javascript": "function reverseList(head) {\n  // Your code here\n};\n",
+      "python": "def reverseList(head):\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "[1,2,3,4,5]", "expected": "[5,4,3,2,1]" },
+      { "input": "[1,2]", "expected": "[2,1]" }
+    ],
+    "tags": ["Linked List", "Recursion"]
+  },
+  {
+    "id": "c9",
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Medium",
+    "category": "Strings",
+    "points": 200,
+    "completions": 2341,
+    "timeLimit": 35,
+    "description": "Given a string `s`, return the longest palindromic substring in `s`.",
+    "examples": [
+      { "input": "s = \"babad\"", "output": "\"bab\"", "explanation": "\"aba\" is also a valid answer." },
+      { "input": "s = \"cbbd\"", "output": "\"bb\"" }
+    ],
+    "starterCode": {
+      "javascript": "function longestPalindrome(s) {\n  // Your code here\n};\n",
+      "python": "def longestPalindrome(s: str) -> str:\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "babad", "expected": "bab" },
+      { "input": "cbbd", "expected": "bb" },
+      { "input": "racecar", "expected": "racecar" }
+    ],
+    "tags": ["String", "DP", "Two Pointers"]
+  },
+  {
+    "id": "c10",
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "category": "Graph",
+    "points": 200,
+    "completions": 3987,
+    "timeLimit": 30,
+    "description": "Given an `m x n` 2D binary grid which represents a map of `'1'`s (land) and `'0'`s (water), return the number of islands.\n\nAn island is surrounded by water and is formed by connecting adjacent lands horizontally or vertically.",
+    "examples": [
+      {
+        "input": "grid = [[\"1\",\"1\",\"1\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\"]]",
+        "output": "1"
+      },
+      {
+        "input": "grid = [[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"1\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"1\",\"1\"]]",
+        "output": "3"
+      }
+    ],
+    "starterCode": {
+      "javascript": "function numIslands(grid) {\n  // Your code here\n};\n",
+      "python": "def numIslands(grid):\n    # Your code here\n    pass\n"
+    },
+    "testCases": [
+      { "input": "[[1,1,1,1,0],[1,1,0,1,0],[1,1,0,0,0],[0,0,0,0,0]]", "expected": "1" },
+      { "input": "[[1,1,0,0,0],[1,1,0,0,0],[0,0,1,0,0],[0,0,0,1,1]]", "expected": "3" }
+    ],
+    "tags": ["DFS", "BFS", "Graph", "Union Find"]
+  }
+]
