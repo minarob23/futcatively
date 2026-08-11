@@ -96,3 +96,15 @@ graph TD
 
 3. **تصفح التطبيق:**
    افتح الرابط التالي في المتصفح: [http://localhost:4028](http://localhost:4028)
+
+---
+
+## 📦 أوامر الحفظ والرفع السريع (Quick Git Commands)
+
+رفع التغييرات بسرعة إلى مستودع المشروع (GitHub):
+
+```bash
+git add .
+git commit -m "m"
+git push
+```
